@@ -1,0 +1,29 @@
+﻿public class chaining{
+public static void main(String [] args){
+    // this is the chaining in java 
+    // and the program gives you the out put in reverse order ;
+
+  fun1();
+
+  System.out.println(" bye");
+}
+   
+   static void fun1(){
+   fun2();
+   System.out.println( "hello");
+
+
+}
+    static void fun2(){
+    fun3();
+    System.out.println(" Hi");
+ } 
+
+ static void fun3(){
+    System.out.println(" how are you");
+ 
+}
+
+
+    }
+
